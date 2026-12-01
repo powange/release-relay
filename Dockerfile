@@ -2,7 +2,7 @@
 # cargo-chef : les dépendances sont compilées dans une couche à part, gardée en cache tant
 # qu'elles ne changent pas (un changement du code ne les recompile pas)
 # Images de base à version fixe (mises à jour par Dependabot : .github/dependabot.yml)
-FROM lukemathwalker/cargo-chef:0.1.78-rust-1.99.1-bookworm AS chef
+FROM lukemathwalker/cargo-chef:0.1.78-rust-1.100.0-bookworm AS chef
 WORKDIR /src
 
 FROM chef AS plan
